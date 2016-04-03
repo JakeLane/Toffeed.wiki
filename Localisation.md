@@ -3,6 +3,7 @@ Toffeed is translated into the following languages:
 * Spanish (es)
 * Simplified and Traditional Chinese (zh-rCN and zh-rTW)
 * Italian (it)
+* Brazilian Portuguese (pt-rBR)
 
 Any contributions to localisation are greatly appreciated.
 
@@ -18,3 +19,4 @@ Once you have finished the translations, either make a Pull Request or send the 
 * [dtorner](/dtorner) - Spanish
 * [Coyoter](/Coyoter) - Simplified and Traditional Chinese
 * [Fla9517](/Fla9517) - Italian
+* [pinportal](/pinportal) - Brazilian Portuguese
